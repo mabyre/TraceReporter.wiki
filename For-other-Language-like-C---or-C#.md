@@ -1,0 +1,1 @@
+Of courses it is possible to adapt TraceReporter to other language by rewriting the Interface with the ASTrace DLL. We can can show you how to make this.
